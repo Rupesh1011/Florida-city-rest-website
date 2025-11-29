@@ -1,0 +1,17 @@
+import Navbar from "@/components/Navbar";
+import HeroSection from "@/components/HeroSection";
+import MenuSection from "@/components/MenuSection";
+import ContactSection from "@/components/ContactSection";
+// ...other imports...
+
+export default function App() {
+  return (
+    <div>
+      <Navbar />
+      <HeroSection />
+      <MenuSection />
+      <ContactSection />
+      {/* ...other components... */}
+    </div>
+  );
+}
